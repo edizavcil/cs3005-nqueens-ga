@@ -1,0 +1,4 @@
+*.o
+nqueens
+test_runner
+.DS_Store
