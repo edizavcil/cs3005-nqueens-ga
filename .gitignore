@@ -2,3 +2,6 @@
 nqueens
 test_runner
 .DS_Store
+test_a
+test_b
+*.exe
