@@ -66,9 +66,9 @@ seed 1 + r for every method, so all methods are compared on the same seeds.
   running is reported for every generation.
 
 ## Execution environment
-- Computer: FILL (processor, RAM)
-- Operating system: FILL
-- Compiler: FILL (output of gcc --version), flags -Wall -Wextra -std=c11
+- Computer: 13th Gen Intel(R) Core(TM) i7-13620H (2.40 GHz), 16,0 GB RAM (laptop plugged in, other applications closed)
+- Operating system: Windows 11 Pro 26H2
+- Compiler: (Rev7, Built by MSYS2 project) 16.2.0, flags -Wall -Wextra -std=c11
 
 ## Procedure
 1. Build: `mingw32-make` and `mingw32-make tools`.
