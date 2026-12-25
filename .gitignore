@@ -9,3 +9,5 @@ test_c
 test_d
 test_batch_output.csv
 *.dSYM/
+summarize
+convergence
