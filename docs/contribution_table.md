@@ -9,3 +9,5 @@
 | Contribution table and AI usage log | Sıla Özalp | Ediz Talha Avcıl | Commit "Add contribution table and AI usage log" |
 | Phase 1: RNG, individual, fitness, validator, selection (src/*.c) + tests 1-5 | Ediz Talha Avcıl | Sıla Özalp | Phase 1 commits, tests/test_a.c (11 passed, 0 failed) |
 | Phase 1: crossover, mutation, population, logger (src/*.c) + tests 6-11 | Sıla Özalp | Ediz Talha Avcıl | Phase 1 commits, tests/test_b.c (9 passed, 0 failed) |
+| Phase 2: GA loop, random search, console UI, main (src/*.c) + tests 13-16 | Ediz Talha Avcıl | Sıla Özalp | Phase 2 commits, tests/test_c.c (6 passed, 0 failed) |
+| Phase 2: config validation, batch experiment mode, Makefile + tests 12, 17 | Sıla Özalp | Ediz Talha Avcıl | Phase 2 commits, tests/test_d.c (13 passed, 0 failed) |
