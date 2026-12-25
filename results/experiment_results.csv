@@ -1,0 +1,7 @@
+run_id,method,config,n,seed,pop_size,selection,tournament_size,crossover_prob,mutation_op,mutation_prob,elite_count,budget,found,termination,best_conflicts,generations,evaluations,elapsed_sec
+1,GA,A,8,1,100,tournament,3,0.900,swap,0.100,2,50000,1,solution_found,0,0,100,0.000000
+2,GA,A,8,2,100,tournament,3,0.900,swap,0.100,2,50000,1,solution_found,0,0,100,0.000000
+3,GA,B,8,1,100,rank,3,0.900,swap,0.100,2,50000,1,solution_found,0,0,100,0.000000
+4,GA,B,8,2,100,rank,3,0.900,swap,0.100,2,50000,1,solution_found,0,0,100,0.000000
+5,RS,RS,8,1,,,,,,,,50000,1,solution_found,0,0,9,0.000000
+6,RS,RS,8,2,,,,,,,,50000,1,solution_found,0,0,6,0.000000
