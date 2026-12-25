@@ -42,8 +42,8 @@ The same budget is used for every method at a given board size.
 |---|---|---|
 | 4 | 10000 | Fixed (small problem) |
 | 8 | 50000 | Fixed (small problem) |
-| 16 | FILL AFTER PILOT | Pilot run (see below) |
-| 32 | FILL AFTER PILOT | Pilot run (see below) |
+| 16 | 200000 | Pilot: A solved 3/3 runs at 200000 (max 103000 evaluations used) |
+| 32 | 1000000 | Pilot: A solved 3/3 runs at 1000000 (max 370148 evaluations used) |
 
 **Pilot procedure:** configuration A, 3 seeds (1-3), N = 16 with budget 200000 and
 N = 32 with budget 1000000. Rule: if A solves at least 1 of the 3 pilot runs, the
