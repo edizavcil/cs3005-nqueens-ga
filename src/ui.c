@@ -408,6 +408,10 @@ static void run_batch_menu(const GAConfig *cfg)
         ec.num_configs++;
     }
     ec.include_random_search = read_yes_no("Also run the random search baseline?", 1);
+        if (read_yes_no("Save per-generation logs for every GA run?", 0)) {
+        read_text("Log folder (must already exist)", "results/logs",
+                  ec.log_dir, (int)sizeof(ec.log_dir));
+    }
     read_text("Output CSV file", "results/experiment_results.csv",
               ec.output_path, (int)sizeof(ec.output_path));
 

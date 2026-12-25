@@ -15,8 +15,9 @@ CORE = src/rng.c src/individual.c src/fitness.c src/validator.c src/selection.c 
 	src/crossover.c src/mutation.c src/population.c src/logger.c
 RUNNERS = src/ga.c src/random_search.c
 APP = $(CORE) $(RUNNERS) src/config.c src/experiment.c src/ui.c src/main.c
+TOOLS = summarize$(EXE) convergence$(EXE)
 
-.PHONY: all test clean
+.PHONY: all test tools clean
 
 all: nqueens$(EXE)
 
@@ -41,5 +42,13 @@ test: test_a$(EXE) test_b$(EXE) test_c$(EXE) test_d$(EXE)
 	$(RUN)test_c$(EXE)
 	$(RUN)test_d$(EXE)
 
+tools: $(TOOLS)
+
+summarize$(EXE): tools/summarize.c
+	$(CC) $(CFLAGS) tools/summarize.c -o $@ -lm
+
+convergence$(EXE): tools/convergence.c
+	$(CC) $(CFLAGS) tools/convergence.c -o $@
+
 clean:
-	-$(RM) nqueens$(EXE) test_a$(EXE) test_b$(EXE) test_c$(EXE) test_d$(EXE) *.o
+	-$(RM) nqueens$(EXE) test_a$(EXE) test_b$(EXE) test_c$(EXE) test_d$(EXE) $(TOOLS) *.o

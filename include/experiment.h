@@ -16,6 +16,8 @@ typedef struct {
     unsigned int base_seed;              /* seed of repetition r = base_seed + r */
     int include_random_search;           /* 1 = also run random search baseline */
     char output_path[256];               /* CSV, one row per run */
+    char log_dir[256];                   /* empty = no logs; otherwise one CSV per GA run:
+                                            <log_dir>/N<n>_<config>_seed<seed>.csv */
 } ExperimentConfig;
 
 int experiment_run(const ExperimentConfig *ec);   /* 0 = success, -1 = error */

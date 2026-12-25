@@ -49,13 +49,16 @@ static void write_row(FILE *f, int run_id, int is_ga, const char *name,
 /* Runs every selected configuration for every board size and repetition.
    Repetition r uses seed base_seed + r for every method, so all methods
    are compared on the same seeds. All settings are validated before the
-   first run, so an invalid setting never leaves a half-written file. */
+   first run, so an invalid setting never leaves a half-written file.
+   If log_dir is set, each GA run writes its per-generation log to
+   <log_dir>/N<n>_<config>_seed<seed>.csv (the folder must exist). */
 int experiment_run(const ExperimentConfig *ec)
 {
     FILE *f;
     GAConfig cfg;
     RunResult res;
     char msg[256];
+    char log_path[600];
     int s, c, r, n, run_id = 0, done = 0, total;
     long budget;
 
@@ -111,8 +114,13 @@ int experiment_run(const ExperimentConfig *ec)
                 cfg.n = n;
                 cfg.max_evaluations = budget;
                 cfg.seed = ec->base_seed + (unsigned int)r;
-                if (ga_run(&cfg, &res, NULL) != 0) {
-                    printf("\nGA run failed (memory error).\n");
+                if (ec->log_dir[0] != '\0') {
+                    snprintf(log_path, sizeof(log_path), "%s/N%d_%s_seed%u.csv",
+                             ec->log_dir, n, ec->config_names[c], cfg.seed);
+                }
+                if (ga_run(&cfg, &res, ec->log_dir[0] != '\0' ? log_path : NULL) != 0) {
+                    printf("\nGA run failed (memory error, or the log folder %s does not exist).\n",
+                           ec->log_dir);
                     fclose(f);
                     return -1;
                 }
