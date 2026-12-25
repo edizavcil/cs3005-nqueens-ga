@@ -1,0 +1,12 @@
+# AI Usage Log
+
+| Date | Student | Tool | Purpose | How the output was verified / corrected |
+|---|---|---|---|---|
+| 2026-12-23 | Ediz, Sıla | Claude | Understanding the project specification and choosing Project 3 | Compared the summary with the original PDF requirements |
+| 2026-12-23 | Ediz, Sıla | Claude | Planning the module structure and the division of work | Checked the split against the PDF's suggested division and module list |
+| 2026-12-23 | Ediz | Claude | Drafting the module header files (include/*.h) | Checked every header with gcc -fsyntax-only; reviewed each prototype against the PDF requirements |
+| 2026-12-23 | Ediz | Claude | Drafting the test plan (docs/test_plan.md) | Calculated expected results by hand (e.g. [0,1,2,3] has 6 conflicting pairs); mapped tests to PDF section 13 |
+| 2026-12-24 | Ediz | Claude | Drafting the shared types header (include/types.h) | Compiled all headers together; checked deep-copy and ownership rules |
+| 2026-12-25 | Sıla | Claude | Windows setup help (MSYS2, Git, VS Code); diagnosing a PATH problem and a wrong Git client (GitHub Desktop) | Verified with gcc --version, mingw32-make --version and git --version |
+| 2026-12-25 | Ediz | Claude | Generating Phase 1 code: rng.c, individual.c, fitness.c, validator.c, selection.c, tests/test_a.c | Compiled with -Wall -Wextra (no warnings); 11 passed, 0 failed; checked memory with -fsanitize=address; reviewed by Sıla |
+| 2026-12-25 | Sıla | Claude | Generating Phase 1 code: crossover.c, mutation.c, population.c, logger.c, tests/test_b.c | Compiled with -Wall -Wextra; 9 passed, 0 failed; fixed a build error caused by an unsaved test file; checked the OX example by hand ([6,5,2,3,4,1,0,7]); reviewed by Ediz |
