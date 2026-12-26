@@ -78,5 +78,10 @@ seed 1 + r for every method, so all methods are compared on the same seeds.
 4. Summary table: `summarize results/experiment_results.csv results/summary.md`.
 5. Convergence data: `convergence results/logs <N> 1 10 <output.csv> <configs...>`.
 
+## Reproducibility check
+The N = 8 experiment was repeated on a second computer (macOS, Apple clang) with the
+same seeds and settings (`results/repro_check_mac.csv`). Success counts and evaluation
+counts were identical to the main run on Windows; only execution times differed.
+
 ## Findings
 (Filled in after the experiments.)
