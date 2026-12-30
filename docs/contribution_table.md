@@ -17,3 +17,9 @@
 | Phase 3: main experiment run (200 runs) and summary table | Sıla Özalp | Ediz Talha Avcıl | results/experiment_results.csv, results/summary.md, results/logs/ |
 | Phase 3: cross-platform reproducibility check | Ediz Talha Avcıl | Sıla Özalp | results/repro_check_mac.csv, results/repro_check_mac_summary.md |
 | Phase 3: convergence data and charts (N=8, N=32), findings for all board sizes | Ediz Talha Avcıl | Sıla Özalp | results/convergence_N8.csv, results/convergence_N32.csv, docs/figures/, Findings section of docs/experiment_plan.md |
+| Phase 4: final test run and test document | Ediz Talha Avcıl | Sıla Özalp | docs/test_run_output.txt, docs/test_document.md |
+| Phase 4: README | Ediz Talha Avcıl | Sıla Özalp | README.md |
+| Phase 4: technical report (written together) | Ediz Talha Avcıl, Sıla Özalp | - | docs/report.pdf (co-authored commit) |
+| Phase 4: AI-use statement | Ediz Talha Avcıl, Sıla Özalp | - | docs/ai_use_statement.md |
+| Phase 4: demonstration video, part 1 (architecture, core algorithms, testing) | Ediz Talha Avcıl | Sıla Özalp | video, part 1 |
+| Phase 4: demonstration video, part 2 (operators, live demo, experiments) | Sıla Özalp | Ediz Talha Avcıl | video, part 2 |
